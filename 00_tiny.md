@@ -321,6 +321,7 @@ Good example: `http://www.w3.org/1998/12/01/chairs`
 - [Size Matters](https://matklad.github.io/2025/11/28/size-matters.html)
 - [Consensus Board Game](https://matklad.github.io/2026/03/19/consensus-board-game.html)
 - [Finding Bugs](https://matklad.github.io/2026/09/19/finding-bugs.html)
+- [Avoid Public Functions Calling Other Public Functions](https://matklad.github.io/2026/10/29/pub-calls-pub.html)
 - [Tracking Time Without Clock](https://tigerbeetle.com/blog/2025-10-21-clockless-time/)
 - [The Write Last, Read First Rule](https://tigerbeetle.com/blog/2025-11-06-the-write-last-read-first-rule/)
 - [One for the Treble, Two for the Time](https://tigerbeetle.com/blog/2026-01-14-bitemporality/)
