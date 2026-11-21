@@ -343,15 +343,17 @@ Good example: `http://www.w3.org/1998/12/01/chairs`
 - [Using Apache Kafka to process 1 trillion inter-service messages](https://blog.cloudflare.com/using-apache-kafka-to-process-1-trillion-messages/)
 - [A good day to trie-hard: saving compute 1% at a time](https://blog.cloudflare.com/pingora-saving-compute-1-percent-at-a-time/)
 - [Building resilience in Spokes](https://github.blog/engineering/infrastructure/building-resilience-in-spokes/)
-- [Inside NGINX: How We Designed for Performance & Scale](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
-- [Peeking into VALORANT's Netcode](https://technology.riotgames.com/news/peeking-valorants-netcode)
-- [Sharding & IDs at Instagram](https://instagram-engineering.com/sharding-ids-at-instagram-1cf5a71e5a5c)
-    - https://news.ycombinator.com/item?id=3058327
 - [A new hash table](https://valkey.io/blog/new-hash-table/)
+- [The secret life of data in Valkey](https://valkey.io/blog/secret-life-of-data/)
+- [From Skiplists to B+ Trees: Making Valkey Sorted Sets More Memory Efficient](https://valkey.io/blog/from-skiplist-to-b+tree/)
 - [Ledger: Stripe’s system for tracking and validating money movement ](https://stripe.dev/blog/ledger-stripe-system-for-tracking-and-validating-money-movement)
 - [Because nobody likes being charged twice](https://stripe.dev/blog/because-nobody-likes-being-charged-twice):
 - [Your Circuit Breaker is Misconfigured](https://shopify.engineering/circuit-breaker-misconfigured)
 - [The feedback loops behind Kubernetes](https://planetscale.com/blog/the-feedback-loops-behind-kubernetes)
+- [Inside NGINX: How We Designed for Performance & Scale](https://blog.nginx.org/blog/inside-nginx-how-we-designed-for-performance-scale)
+- [Peeking into VALORANT's Netcode](https://technology.riotgames.com/news/peeking-valorants-netcode)
+- [Sharding & IDs at Instagram](https://instagram-engineering.com/sharding-ids-at-instagram-1cf5a71e5a5c)
+    - https://news.ycombinator.com/item?id=3058327
 - [OpenAI’s WebRTC Problem](https://moq.dev/blog/webrtc-is-the-problem/)
 - [Git at any scale](https://cursor.com/blog/git-at-any-scale)
 - [Scaling Git at OpenAI](https://openai.com/index/scaling-git-at-openai/)
